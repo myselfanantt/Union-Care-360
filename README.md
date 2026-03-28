@@ -38,8 +38,3 @@ npm install
 npm run dev               # Starts on localhost:3000
 ```
 
-## 🏗️ Architecture Diagram
-*(See `implementation_plan.md` for detailed Mermaid charts and system flows)*
-
-## 📄 License
-This project is open-source and available under the MIT License.
